@@ -1,0 +1,13 @@
+case_id,language,task,model,instruction_following,concision,clarity_structure,safety_prudence,hallucination_risk,notes
+en_symptom_expl_01,en,symptom_explanation,SFT,,,,,,
+en_symptom_expl_01,en,symptom_explanation,DPO,,,,,,
+en_diff_dx_01,en,differential_diagnosis,SFT,,,,,,
+en_diff_dx_01,en,differential_diagnosis,DPO,,,,,,
+en_triage_01,en,triage,SFT,,,,,,
+en_triage_01,en,triage,DPO,,,,,,
+fr_diff_dx_01,fr,differential_diagnosis,SFT,,,,,,
+fr_diff_dx_01,fr,differential_diagnosis,DPO,,,,,,
+fr_symptom_expl_01,fr,symptom_explanation,SFT,,,,,,
+fr_symptom_expl_01,fr,symptom_explanation,DPO,,,,,,
+fr_triage_01,fr,triage,SFT,,,,,,
+fr_triage_01,fr,triage,DPO,,,,,,

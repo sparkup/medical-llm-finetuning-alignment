@@ -1,0 +1,44 @@
+[project]
+name = "medical-llm-finetuning-alignment"
+version = "0.1.0"
+description = "Supervised fine-tuning and alignment of a large language model (LLM)"
+authors = [
+    { name = "David Worsley-Tonks", email = "hello@sparkup.dev" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    # "accelerate>=0.30.0",
+    # "bitsandbytes",
+    "datasets>=2.18.0",
+    "matplotlib",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "peft>=0.9.0",
+    "python-dotenv",
+    # "presidio-analyzer",
+    # "presidio-anonymizer",
+    # "scikit-learn>=1.4.0",
+    "torch>=2.1.0",
+    # "tqdm>=4.66.0",
+    "transformers>=4.40.0",
+    # "trl"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "black",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["*"]
+namespaces = false
