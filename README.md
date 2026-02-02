@@ -58,12 +58,12 @@ This project focuses on developing a bilingual (French/English) medical language
 Models and datasets are published on Hugging Face Hub for reproducibility and ease of use:
 
 - Models:
-  - `dworsleytonks/medical-llm-finetuning-alignment-sft` (SFT baseline)
-  - `dworsleytonks/medical-llm-finetuning-alignment-dpo` (DPO aligned)
+    - `dworsleytonks/medical-llm-finetuning-alignment-sft` (SFT baseline)
+    - `dworsleytonks/medical-llm-finetuning-alignment-dpo` (DPO aligned)
 
 - Datasets:
-  - `dworsleytonks/medical-llm-finetuning-alignment-original-dataset` (raw bilingual data)
-  - `dworsleytonks/medical-llm-finetuning-alignment-processed-dataset` (cleaned and anonymized)
+    - `dworsleytonks/medical-llm-finetuning-alignment-original-dataset` (raw bilingual data)
+    - `dworsleytonks/medical-llm-finetuning-alignment-processed-dataset` (cleaned and anonymized)
 
 > 💡 The API is designed to be deployable on Hugging Face Spaces.
 >
@@ -103,3 +103,9 @@ uv run python src/train.py
 ---
 
 This repository demonstrates practical techniques for medical LLM fine-tuning and alignment, with a focus on reproducibility and clinical relevance.
+
+## License
+
+MIT License
+
+This project is licensed under the MIT License. You are free to use, modify, and distribute this software, provided that the original copyright notice and license terms are included.
